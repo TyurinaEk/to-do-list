@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Курсовая Тюрина</title>
+    <link rel="stylesheet" href="stylekursovaia.css">
+    <script src="kursovaia.js"></script>
+</head>
+<body>
+    <div class="header">
+        <div class="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <div class="menu" id="menu">
+        <a href="index.html">Рекомендуемые места</a>
+        <a href="map.html">Открыть блокнот</a>
+    </div>
+
+    <div class="slides-container">
+        <section class="slide" id="slide1">
+            <h1> Идеи </h1>
+            <h1> активного отдыха </h1>
+        </section>
+        
+        <section class="slide" id="slide2">
+            <h1>БАСКЕТБОЛЬНАЯ ПЛОЩАДКА</h1>
+            <h1 class="skate-title">СКЕЙТ-ПАРК</h1>
+        </section>
+        
+        <section class="slide" id="slide3">
+            <h1>спорт-площадка</h1>
+            <h1 class="voley-title">волейбольная площадка</h1>
+        </section>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            menu.classList.toggle('show');
+        }
+    </script>
+</body>
+</html>

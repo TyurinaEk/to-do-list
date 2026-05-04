@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Заметки на карте</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="map.css">
+</head>
+<body>
+    <div class="header">
+        <button class="back-btn" onclick="window.location.href='index.html'">← На главную</button>
+    </div>
+
+    <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Искать место">
+        <button id="searchBtn">Найти</button>
+    </div>
+
+    <div class="main-container">
+        <div id="map"></div>
+        <div class="events-panel">
+            <h3>Блокнот</h3>
+            <button id="newNoteBtn" class="new-note-btn"> Новая заметка</button>
+            <div class="events-list" id="eventsList"></div>
+        </div>
+    </div>
+
+    <div class="add-form" id="addForm">
+        <input type="text" id="addressInput" placeholder="Адрес">
+        <textarea id="activityText" rows="2" placeholder="Текст заметки"></textarea>
+        <input type="date" id="eventDate" placeholder="Дата события">
+        <input type="time" id="eventTime" placeholder="Время события">
+        <button id="submitBtn">Сохранить заметку</button>
+        <button id="cancelBtn">Отмена</button>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="map.js"></script>
+</body>
+</html>
